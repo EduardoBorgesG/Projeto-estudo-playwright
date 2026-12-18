@@ -1,0 +1,17 @@
+{
+  "name": "projeto-estudo-playwright",
+  "version": "1.0.0",
+  "description": "End-to-end tests for saucedemo.com with Playwright and TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  }
+}
